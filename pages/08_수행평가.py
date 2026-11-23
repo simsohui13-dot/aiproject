@@ -158,3 +158,49 @@ if st.button("디저트 추천받기 ✨", type="primary", use_container_width=T
                     # 특징 및 유래 설명
                     st.markdown(f"**✨ 디저트의 특징**\n\n{d['features']}")
                     st.markdown(f"**📜 디저트의 유래**\n\n{d['origin']}")
+
+# [추가] 연핑크색 배경 및 카드 스타일링
+st.markdown(
+    """
+    <style>
+    .stApp {
+        background-color: #FFF0F5;
+    }
+    header[data-testid="stHeader"] {
+        background-color: rgba(255, 240, 245, 0.8);
+    }
+    div[data-testid="stVerticalBlockBorderWrapper"] {
+        background-color: #FFFFFF;
+        border-radius: 15px;
+        border: 1px solid #FFD1DC;
+        box-shadow: 0 4px 10px rgba(255, 182, 193, 0.25);
+        padding: 10px;
+    }
+    div.stButton > button:first-child {
+        background-color: #FF85A1;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        font-weight: bold;
+    }
+    div.stButton > button:first-child:hover {
+        background-color: #FF6B8B;
+        color: white;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True
+)
+
+DESSERT_IMAGES = {
+    "티라미수 (Tiramisu)": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=800&q=80",
+    "크렘 브륄레 (Crème Brûlée)": "https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?auto=format&fit=crop&w=800&q=80",
+    "브라우니 (Chocolate Brownie)": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80",
+    "프렌치 토스트 (French Toast)": "https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=800&q=80",
+    "판나코타 (Panna Cotta)": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80",
+    "마들렌 (Madeleine)": "https://images.unsplash.com/photo-1618426703623-c1b335803e07?auto=format&fit=crop&w=800&q=80",
+    "바나나 푸딩 (Banana Pudding)": "https://images.unsplash.com/photo-1586040140378-b5634cb4c8fc?auto=format&fit=crop&w=800&q=80",
+    "스콘 (Scone)": "https://images.unsplash.com/photo-1589119908995-c6837fa14848?auto=format&fit=crop&w=800&q=80",
+    "초코칩 쿠키 (Chocolate Chip Cookie)": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80",
+    "딸기 쇼트케이크 (Strawberry Shortcake)": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80"
+}
